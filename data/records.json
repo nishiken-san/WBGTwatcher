@@ -1606,5 +1606,17 @@
   "tminTime": "07:20",
   "wbgtMax": 15.9,
   "final": true
+ },
+ "2026-12-25": {
+  "t10": 7.4,
+  "h10": 95,
+  "t15": 9.3,
+  "h15": 91,
+  "tmax": 9.8,
+  "tmaxTime": "19:10",
+  "tmin": 6.1,
+  "tminTime": "23:50",
+  "wbgtMax": 13.9,
+  "final": true
  }
 }
