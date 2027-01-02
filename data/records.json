@@ -1702,5 +1702,17 @@
   "tminTime": "22:40",
   "wbgtMax": 11.7,
   "final": true
+ },
+ "2027-01-02": {
+  "t10": 3.7,
+  "h10": 59,
+  "t15": 6.2,
+  "h15": 45,
+  "tmax": 6.5,
+  "tmaxTime": "14:10",
+  "tmin": -0.3,
+  "tminTime": "05:10",
+  "wbgtMax": 9.4,
+  "final": true
  }
 }
